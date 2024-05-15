@@ -1,4 +1,4 @@
-## How-To
+# How-To
 To interact with the Project Ambr API, use the `AmbrAPI` class.
 
 ```py
