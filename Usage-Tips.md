@@ -41,7 +41,7 @@ class ArtifactSet(BaseModel):
 
 ## Catching exceptions
 
-All exception classes can be found in [ambr/exceptions.py](https://github.com/seriaati/ambr/blob/bb62963040ba76fd07b392321bee718314c1fc74/ambr/exceptions.py), Catch them with `try-except`.
+All exception classes can be found in [ambr/exceptions.py](https://github.com/seriaati/ambr/blob/main/ambr/exceptions.py), Catch them with `try-except`.
 ```py
 import ambr
 
