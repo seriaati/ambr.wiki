@@ -1,5 +1,6 @@
 # About `AmbrAPI`
-The `AmbrAPI` has the following parameters:
+`AmbrAPI` is the main class that you use to interact with the ambr API.  
+The `AmbrAPI` class has the following parameters:
 
 ## Language
 Changes the language of contents returned by the wrapper, such as weapon names, character names, etc.
